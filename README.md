@@ -1,5 +1,6 @@
 # [Smart Careers - NodeJS/ExpressJS - backend server]
-
+An AI-powered HR recruitment application for a streamlined, clear and rapid process.
+Leverage AI capabilities to help professionals getting access to career opportunities. 
 ## Getting Started
 
 ### Prerequisites
